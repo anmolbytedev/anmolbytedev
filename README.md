@@ -17,4 +17,4 @@ TypeScript · React · Node.js · Python · Cloudflare Workers/Pages · GitHub A
 
 - Portfolio: https://anmolbyte.dev
 - LinkedIn: https://www.linkedin.com/in/anmolbyte/
-- Email: hello@anmolbyte.dev
+- Email: anmolbyte.dev@gmail.com
