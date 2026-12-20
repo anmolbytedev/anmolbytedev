@@ -9,7 +9,7 @@ Ships as a web app, a [GitHub Action](https://github.com/anmolbytedev/repo-xray)
 
 **[Apna RTU](https://play.google.com/store/apps/details?id=apna.rtu)** — Android learning app for RTU and GATE students: unit-wise syllabus, previous-year questions, SGPA calculator and attendance tracking. Live on Google Play.
 
-**[Complaint Management Portal](https://github.com/anmolajnabee/Complaint-Management-Portal-JEC-KUKAS)** — Campus grievance and maintenance portal with role-based access for students, faculty and admin, milestone tracking and announcements. Built with TypeScript on Cloudflare Workers.
+**[Complaint Management Portal](https://complaint-management-portal.anmolkr.workers.dev/)** — Campus grievance and maintenance portal with role-based access for students, faculty and admin, milestone tracking and announcements. Built with TypeScript on Cloudflare Workers.
 
 **[Capacity Connect](https://github.com/anmolajnabee/Capacity-Connect-Training-Platform)** — Full-stack training platform with capacity registry, workflows and assessments. Built with Python and Reflex.
 
