@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Anmol Kumar 👋
 
-<!--
-**anmolbytedev/anmolbytedev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Independent software engineer from Jaipur, India. I build developer tools and web products end to end — from idea to deployment.
 
-Here are some ideas to get you started:
+## Featured work
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[Repo X-Ray](https://repo-xray.pages.dev)** — paste any public GitHub repo and see its architecture graph, circular dependencies, riskiest files and dead code. Free, no signup, code never leaves your browser. Also a [GitHub Action](https://github.com/anmolbytedev/repo-xray) and an MCP server on npm: `npx repo-xray-mcp`
+- **[Apna RTU](https://play.google.com/store/apps/details?id=apna.rtu)** — Android learning app for RTU/GATE students: syllabus, PYQs, SGPA calculator, attendance tracking. Live on Google Play.
+- **[Complaint Management Portal](https://complaint-management-portal.anmolajnabee.workers.dev/)** — campus grievance system with role-based access for students, faculty and admin.
+- **[Capacity Connect](https://capacity-connect-training-platform.vercel.app)** — full-stack training platform with capacity registry, workflows and assessments.
+
+## Stack
+
+TypeScript · React · Node.js · Python · Cloudflare Workers/Pages · GitHub Actions · Android
+
+## Elsewhere
+
+- Portfolio: https://anmolbyte.dev
+- LinkedIn: https://www.linkedin.com/in/anmolbyte/
+- Email: hello@anmolbyte.dev
